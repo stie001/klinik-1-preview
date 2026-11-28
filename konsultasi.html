@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking Konsultasi Dokter Kulit | Klinik Complex Bandung</title>
+  <meta name="description" content="Reservasi konsultasi dengan dokter spesialis kulit di Klinik Complex Bandung. Isi formulir, tim admin akan menghubungi Anda lewat WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0098b6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Booking Konsultasi | Klinik Complex Bandung">
+  <meta property="og:description" content="Isi data singkat untuk reservasi konsultasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo"><img src="images/logo-klinik-complex.png" alt="Logo Klinik Complex" width="32" height="32"></a>
+    <button class="menu-btn" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+    <nav id="menu" aria-label="Menu utama">
+      <a href="index.html">Beranda</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="galeri.html">Galeri</a>
+      <a class="cta" href="konsultasi.html" aria-current="page">Konsultasi</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" style="padding-bottom:20px;background:#fff">
+      <h1 class="page-title">Formulir Reservasi</h1>
+      <p>Isi data singkat di bawah ini</p>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+      <div class="container">
+        <form id="form-booking" class="card form-card reveal" autocomplete="on">
+          <div class="row"><label for="nama">Nama Lengkap</label><input type="text" id="nama" name="nama" required autocomplete="name"></div>
+          <div class="row"><label for="wa">No. WhatsApp</label><input type="tel" id="wa" name="wa" required autocomplete="tel" inputmode="tel"></div>
+          <div class="row"><label for="keluhan">Keluhan</label><input type="text" id="keluhan" name="keluhan" required></div>
+          <div class="row"><label for="tanggal">Tanggal Kunjungan</label><input type="date" id="tanggal" name="tanggal" required></div>
+          <button type="submit" class="btn"><span class="ic ic-send"></span>Booking Sekarang</button>
+          <small>Tim admin kami akan segera menghubungi Anda melalui WhatsApp untuk konfirmasi jadwal.</small>
+        </form>
+
+        <h2 class="info-title center reveal">Informasi Kontak & Alamat</h2>
+        <div class="map reveal" id="maps">Maps</div>
+        <!-- Nanti ganti isi div.map dengan: <iframe src="LINK_EMBED_GOOGLE_MAPS" title="Lokasi Klinik Complex" loading="lazy"></iframe> -->
+        <div class="map-btn"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jl.+Soekarno-Hatta+Bandung" target="_blank" rel="noopener">Lihat Maps</a></div>
+
+        <ul class="contact-list reveal">
+          <li>Alamat Klinik: Jl. Soekarno-Hatta No. XX,Kota Bandung,Jawa Barat, 40356.</li>
+          <li>Jam Operasional: Senin – Sabtu (09.00 – 20.00 WIB) | Minggu & Hari Libur Nasional (Tutup / Dengan Perjanjian Khusus)</li>
+          <li>WhatsApp & Telepon: +62 812-XXXX-XXXX</li>
+          <li>Email & Media Sosial: klinikcomplex.co | Instagram: @</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav class="footer-nav" aria-label="Menu footer">
+      <a href="index.html">Beranda</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="jadwal.html">Jadwal</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="konsultasi.html" aria-current="page">Konsultasi</a>
+    </nav>
+    <div class="footer-grid">
+      <div>
+        <strong>Klinik Complex</strong>
+        <p>Jl. Soekarno-Hatta No. XX,<br>Kota Bandung,<br>Jawa Barat, 40356.</p>
+      </div>
+      <div class="footer-logo"><img src="images/logo-klinik-complex-putih.png" alt="Logo Klinik Complex" width="56" height="56" loading="lazy"></div>
+      <div class="footer-contact">
+        <p><span class="ic ic-phone"></span>(022) 000 000</p>
+        <p>klinikcomplex.id</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook Klinik Complex"><span class="ic ic-fb"></span></a>
+          <a href="#" aria-label="Instagram Klinik Complex"><span class="ic ic-ig"></span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
